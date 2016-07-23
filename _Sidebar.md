@@ -1,4 +1,4 @@
-##[Home](https://github.com/marc-hanheide/QuickVote/wiki/Quick-Vote-Wiki)
+##[Home](https://github.com/marc-hanheide/QuickVote/wiki/)
 
 ## [Administration](https://github.com/marc-hanheide/QuickVote/wiki/Admin's-Guide)
 [Installation](https://github.com/marc-hanheide/QuickVote/wiki/Installation)
