@@ -13,7 +13,7 @@ Open a CMD window and navigate the console to `C:\Python27\Scripts`. Once in thi
 Remaining in the same directory as you were in for installing web.py, enter the command `pip install pymongo`. This module is required to connect to MongoDB.
 
 ### Installing MongoDB
-To install MongoDB follow the installation instructions available [here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/). Once installed either navigate to the bin directory within your MongoDB directory (mine is `C:\Program Files\MongoDB\Server\3.2\bin`) or added the same directory to your system path. If you want to set up MongoDB as a service refer back to the MongoDB instructions. If you wish to use MongoDB as an open console enter `mongod "C:\database"` (replace database with desired directory for your database files) into your console.
+To install MongoDB follow the installation instructions available [here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/). Once installed either navigate to the bin directory within your MongoDB directory (mine is `C:\Program Files\MongoDB\Server\3.2\bin`) or added the same directory to your system path. If you want to set up MongoDB as a service refer back to the MongoDB instructions. If you wish to use MongoDB as an open console enter `mongod --dbpath "C:\database"` (replace database with desired directory for your database files) into your console.
 
 You should now have an operational instance of MongoDB in place.
 
