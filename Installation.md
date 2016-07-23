@@ -21,21 +21,21 @@ You should now have an operational instance of MongoDB in place.
 To launch the application double click **app.py** in the Quick Vote folder or run it from the command line. Open your browser of choice and enter `http://localhost:8212/` to open the application on its default port. If you wish to use a different port edit the **config.py** file and replace **8212** with the new port number, as shown below:
 
 Original:
-'''python
+```python
 listen_port = 8212
 mongo_host = 'localhost'
 mongo_port = 27017
 base_url = "http://localhost/"
  # dummy data to stop proxy buffering
 dummy_data = range(0, 2048)
-'''
+```
 Modified:
-'''python
+```python
 listen_port = 8080
 mongo_host = 'localhost'
 mongo_port = 27017
 base_url = "http://localhost/"
  # dummy data to stop proxy buffering
 dummy_data = range(0, 2048)
-'''
+```
 
