@@ -1,5 +1,3 @@
-# Administration
-
 ###[Installation](https://github.com/marc-hanheide/QuickVote/wiki/)
 In this section the Wiki will address methods for installation on both Windows and Linux.
 
