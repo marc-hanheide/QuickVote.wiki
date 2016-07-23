@@ -3,6 +3,12 @@
 
 [User Management](https://github.com/marc-hanheide/QuickVote/wiki/)
 
+[Domain Management](https://github.com/marc-hanheide/QuickVote/wiki/)
+
+[Creating Questions](https://github.com/marc-hanheide/QuickVote/wiki/)
+
+[Displaying Questions](https://github.com/marc-hanheide/QuickVote/wiki/)
+
 ## [User](https://github.com/marc-hanheide/QuickVote/wiki/User's-Guide)
 [Finding Domain](https://github.com/marc-hanheide/QuickVote/wiki/)
 
