@@ -1,6 +1,9 @@
 ## [Administration](https://github.com/marc-hanheide/QuickVote/wiki/Admin's-Guide)
 [Installation](https://github.com/marc-hanheide/QuickVote/wiki/)
+
 [User Management](https://github.com/marc-hanheide/QuickVote/wiki/)
+
 ## [User](https://github.com/marc-hanheide/QuickVote/wiki/User's-Guide)
 [Finding Domain](https://github.com/marc-hanheide/QuickVote/wiki/)
+
 [Answering Questions](https://github.com/marc-hanheide/QuickVote/wiki/)
