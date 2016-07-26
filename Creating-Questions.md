@@ -1,7 +1,7 @@
 ## Open the Editor
 Navigate to the domain that you wish to create / edit the questions of. Follow the link within the domain manage page named **Edit Domain Questions**. Alternatively navigate to `http://[sitename]/[domain]/editor`.
 
-![Edit Domain Questions Link](https://dl.dropboxusercontent.com/s/hvwsqtskxw14way/EditQ.PNG?dl=0?raw=1)
+![Edit Domain Questions Link](domain_question_link.png)
 
 ## Create a New Question
 At the top of the edit panel within the question editor is a drop down button. Click the drop down button and select the last option named **new question**.
